@@ -29,7 +29,7 @@ Alt = ......... freeimage.host<br>
 Alt + DEL ...... Remove All Selection<br>
 Alt + End ----- Найти причину<br>  скроллбара<br>
 Alt + &lt; ...... Запуск  go_FindImage<br>
-Alt + &gt; ...... window.GLOBAL_drag во фрейме
+Alt + &gt; ...... window.GLOBAL_drag во фрейме<br>
 Alt + E ....... Remove Sticky Header<br>
 Alt + H ...... check-host.net<br> 
 Alt + Q ...... Open link mp4 in local<br>  player<br>
