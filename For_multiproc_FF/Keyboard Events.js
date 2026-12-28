@@ -84,7 +84,10 @@ document.querySelector('[value="Dec >Hex"]').onclick = decimalToHexString;
 document.querySelector('[value="keyCode >key"]').onclick = keyCodeToName;
 document.querySelector('[value="charCode >key"]').onclick = charCodeToLetter;
 document.querySelector('[value="Hex >Dec"]').onclick = hexStringtoDecimal;  
-document.querySelector('[value="C L O S E"]').onclick =()=>document.getElementById('kbev').remove(); 
+document.querySelector('[value="C L O S E"]').onclick =()=>{
+  document.getElementById('kbev').remove();
+  document.getElementById('keyboard_events').remove()
+}
  document.querySelector('[value="Clear All"]').onclick = function() {
     area.value = ''; this.previousElementSibling.value = ''; kinput.focus();document.querySelector('#conv').value=''
  };  //Drag()   
