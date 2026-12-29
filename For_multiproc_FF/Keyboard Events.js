@@ -5,7 +5,7 @@ let q = `
        #kbev input[type="button"] {all: revert}
        #kbev {
            position:fixed; top:0; left:100px; background:white; 
-           z-index:99999; border: 1px solid; padding: 4px;
+           z-index:99999; border: 1px solid; padding: 4px; text-align: left
         }
        #kinput {max-width: 490px; box-sizing: border-box}
        #conv {max-width: 200px;  box-sizing: border-box} 
