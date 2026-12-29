@@ -40,7 +40,7 @@ let bt5 = b(); bt5.innerHTML = 'RGB<>HEX'; bt5.onclick =
 let clear = b(); clear.innerHTML='=CLEAR='; clear.onclick=
 ()=>{textarea.value = ''; textarea.focus()}
 let btcls = b(); btcls.id = 'btcls'; btcls.innerHTML='CLOSE'; 
-btcls.onclick=()=>{dv.remove(); document.getElementById('url_decoder').remove();
+btcls.onclick=()=>{dv.remove(); document.getElementById('url_decoder').remove()};
 dv.append(st, textarea, br(), bt1, bt2, clear, btcls, br(), bt3, bt4, bt5);
 document.body.appendChild(dv);
 textarea.focus(); 
