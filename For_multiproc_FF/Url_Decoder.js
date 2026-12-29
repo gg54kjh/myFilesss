@@ -39,9 +39,8 @@ let bt5 = b(); bt5.innerHTML = 'RGB<>HEX'; bt5.onclick =
 ()=>{ dv.remove(); runRgbHex() }
 let clear = b(); clear.innerHTML='=CLEAR='; clear.onclick=
 ()=>{textarea.value = ''; textarea.focus()}
-let btcls = b(); btcls.id = 'btcls'; btcls.innerHTML='CLOSE'; btcls.onclick=()=>dv.remove();
-//bt1.style.width=bt2.style.width=bt3.style.width=bt4.style.width=bt5.style.width=clear.style.width='17%';
-//btcls.style.width='48%';
+let btcls = b(); btcls.id = 'btcls'; btcls.innerHTML='CLOSE'; 
+btcls.onclick=()=>{dv.remove(); document.getElementById('url_decoder').remove();
 dv.append(st, textarea, br(), bt1, bt2, clear, btcls, br(), bt3, bt4, bt5);
 document.body.appendChild(dv);
 textarea.focus(); 
