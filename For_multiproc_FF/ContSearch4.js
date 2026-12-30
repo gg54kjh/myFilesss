@@ -8,13 +8,13 @@ d.innerHTML=
           <span id="d1_" class="cl1">Archive</span><span id="d2_"  class="cl1">Urban</span><span id="d3_" class="cl1">&#x27A4;&#x27A4;&#x27A4;</span>
        </div>
         <div style="display:flex">  
-             <div class="Yan cl3" style="margin-right:3px;">Yandex</div>
+             <div class="Yan cl3" style="width:100%">Yandex</div>
         </div>
        <div id='combo1' class="_comb">
-          <span id="d1" class="cl1">Google Img</span>
+          <span id="d1" class="cl1" style="width:100%">Google Img</span>
        </div>
        <div id='combo2' class="_comb">
-          <span id="d4" class="cl3">Yandex Img</span>
+          <span id="d4" class="cl3" style="width:100%">Yandex Img</span>
        </div>
        <div id='combo3' class="_comb">
           <span id="d7" class="cl4">Alt + 8</span><span id="d8" class="cl4">Resize</span><span id="d9" class="cl4">Webp ></span>
