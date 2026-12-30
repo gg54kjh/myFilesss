@@ -39,7 +39,7 @@ var raznH = visualViewport.width - d.getBoundingClientRect().right - 10,
 if(raznH<0) d.style.left = d.getBoundingClientRect().left + raznH +'px';
 setTimeout(()=>{if(raznV>0) {d.style.top='unset'; d.style.bottom='3px'}}, 0);
 if(d.getBoundingClientRect().top<0)  d.style.top = '5px';
-var s = String(getSelection());
+var s = String(getSelection()); if (u.target.tagName == 'IMG') s = u.target.src;
 if (!s) { 
    let inp = document.createElement('input');
    document.getElementById('contSearch').prepend(inp);
@@ -79,10 +79,7 @@ console.log("%c Из cont.search поиск по Яндекс url:", "font-famil
           open("https://yandex.ru/search/?text=" +s) ;  return
      }
      if(arg.textContent=='Google Img'){
-          if(s.startsWith('http')) {
-             open("https://lens.google.com/uploadbyurl?url=" +s)
-          }
-          else open("https://www.google.com/search?tbm=isch&hl=ru&source=hp&q=" +encodeURIComponent(s)) ;
+          open("https://www.google.com/search?tbm=isch&hl=ru&source=hp&q=" +encodeURIComponent(s)) ;
           return
      }
      if(arg.textContent=='Yandex Img'){
