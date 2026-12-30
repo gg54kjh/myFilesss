@@ -8,14 +8,13 @@ d.innerHTML=
           <span id="d1_" class="cl1">Archive</span><span id="d2_"  class="cl1">Urban</span><span id="d3_" class="cl1">&#x27A4;&#x27A4;&#x27A4;</span>
        </div>
         <div style="display:flex">  
-             <div class="Yan cl3" style="margin-right:3px; width:43%">Yandex</div>
-             <div class="cl1 Yan" style="margin-left:0; width:52%">Google no AI</div>
+             <div class="Yan cl3" style="margin-right:3px;">Yandex</div>
         </div>
        <div id='combo1' class="_comb">
-          <span id="d1" class="cl1">GImg</span><span><a id="lense" href="#">Lense</a></span><span id="d3" class="cl1">GImg Yap</span>
+          <span id="d1" class="cl1">Google Img</span>
        </div>
        <div id='combo2' class="_comb">
-          <span id="d4" class="cl3">Yandex Img</span><span id="d6" class="cl3">YaImg Yap</span>
+          <span id="d4" class="cl3">Yandex Img</span>
        </div>
        <div id='combo3' class="_comb">
           <span id="d7" class="cl4">Alt + 8</span><span id="d8" class="cl4">Resize</span><span id="d9" class="cl4">Webp ></span>
@@ -79,35 +78,18 @@ doc.addEventListener('mousedown', rer=e=>{
 console.log("%c Из cont.search поиск по Яндекс url:", "font-family:verdana; font-weight:800; color: limegreen", "\nhttps://yandex.ru/search/?text=" +s);
           open("https://yandex.ru/search/?text=" +s) ;  return
      }
-     if(arg.textContent=='Google no AI'){
-          open("https://www.google.com/search?client=opera&udm=web&q=" +s)
-     }     
-     if(arg.textContent=='GImg'){
+     if(arg.textContent=='Google Img'){
           if(s.startsWith('http')) {
              open("https://lens.google.com/uploadbyurl?url=" +s)
           }
           else open("https://www.google.com/search?tbm=isch&hl=ru&source=hp&q=" +encodeURIComponent(s)) ;
           return
      }
-     if (arg.textContent=='Lense') {
-        open
-          ('https://www.google.com/searchbyimage?image_url=' +s+ '&client=firefox-b-d');
-        return
-     }
-
-     if(arg.textContent=='GImg Yap'){
-        location.href = location.href + '&as_sitesearch=yaplakal.com'
-     }
      if(arg.textContent=='Yandex Img'){
         if(s.startsWith('http'))
            open("https://yandex.ru/images/search?rpt=imageview&url=" +encodeURIComponent (s)) ;
         else  open("http://yandex.ru/images/search?text=" +encodeURIComponent (s));
         return
-     }
-     if(arg.textContent=='YaImg Yap'){
-        open
-          ( 'https://yandex.ru/images/search?url='+
-           encodeURIComponent(s)+'&rpt=imageview&site=www.yaplakal.com' ) ;  return
      }
      if(arg.textContent=='Alt + 8'){
           open('https://www.online-image-editor.com//?fa=upload_image&tool=crop&image_path=' +encodeURIComponent (s)) ;  return
@@ -120,7 +102,6 @@ console.log("%c Из cont.search поиск по Яндекс url:", "font-famil
           return
       }
       if(arg.textContent=='Yandex by site'){
-          var domaine = location.host.replace('inkubator.yaplakal.', 'www.yaplakal.');
           if(getSelection().toString()=='' && !doc.activeElement.textLength)
                 s = prompt('Search  ' +domaine+ '   using Yandex:', '') ;  if(!s) return;
           open('https://www.yandex.ru/yandsearch?text=site:' + domaine + ' ' + s) ;  return
@@ -151,7 +132,7 @@ console.log("%c Из cont.search поиск по Яндекс url:", "font-famil
           open('https://caniuse.com/?search=' +s); return
       }
       if(arg.textContent=='Ethymol.'){
-           openPage('https://lexicography.online/etymology/' + s.split('')[0] + '/' + s) ;  return
+           open('https://lexicography.online/etymology/' + s.split('')[0] + '/' + s) ;  return
       }
       if(arg.textContent=='Gramota.ru Phrase'){
            open('http://new.gramota.ru/spravka/buro/search-answer?s='+encodeURIComponent(s)) ;  return
