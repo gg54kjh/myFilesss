@@ -80,7 +80,7 @@ console.log("%c Из cont.search поиск по Яндекс url:", "font-famil
      }
      if(arg.textContent=='Google Img'){
           if(s.startsWith('http')) {
-              open('https://www.google.com/searchbyimage?image_url=' + s
+              open('https://www.google.com/searchbyimage?image_url=' + s)
           }    
           else open("https://www.google.com/search?tbm=isch&hl=ru&source=hp&q=" +encodeURIComponent(s)) ;
           return
