@@ -43,8 +43,12 @@ if(d.getBoundingClientRect().top<0)  d.style.top = '5px';
 var s = String(getSelection());
 if (!s) { 
    let inp = document.createElement('input');
-   document.getElementById('contSearch').prepend(inp); inp.focus();
-  inp.oninput=()=>s = inp.value  
+   document.getElementById('contSearch').prepend(inp);
+   inp.style.border = '2px red solid'; 
+   setTimeout(()=>d.style.opacity=0, 350); setTimeout(()=>d.style.opacity=1, 450);
+   setTimeout(()=>d.style.opacity=0, 650); setTimeout(()=>d.style.opacity=1, 850); 
+   inp.focus();
+   inp.oninput=()=>s = inp.value  
 }
 var remMoDown = fn => { d.remove();  doc.removeEventListener('mousedown', fn) };
 doc.addEventListener('mousedown', rer=e=>{
