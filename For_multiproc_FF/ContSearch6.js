@@ -79,7 +79,10 @@ console.log("%c Из cont.search поиск по Яндекс url:", "font-famil
           open("https://yandex.ru/search/?text=" +s) ;  return
      }
      if(arg.textContent=='Google Img'){
-          open("https://www.google.com/search?tbm=isch&hl=ru&source=hp&q=" +encodeURIComponent(s)) ;
+          if(s.startsWith('http')) {
+              open('https://www.google.com/searchbyimage?image_url=' + s
+          }    
+          else open("https://www.google.com/search?tbm=isch&hl=ru&source=hp&q=" +encodeURIComponent(s)) ;
           return
      }
      if(arg.textContent=='Yandex Img'){
