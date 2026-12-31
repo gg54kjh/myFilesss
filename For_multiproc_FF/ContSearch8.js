@@ -1,7 +1,9 @@
 (()=>{
-var X, Y;
-document.addEventListener('mousemove', u=>{X = u.clientX; Y = u.clientY;
- var  doc=document, lft = X, tp = Y-124, d = document.getElementById('contSearch');
+var X, Y, d = document.getElementById('contSearch');
+ 
+var lft = d.coord.x, tp = d.coord.y-124;
+/*document.addEventListener('mousemove', u=>{X = u.clientX; Y = u.clientY;
+ var  doc=document, lft = X, tp = Y-124, d = document.getElementById('contSearch');*/
 d.className='mydiv_class';
 d.innerHTML=
     `  <div id="combo_"   class="_comb">
