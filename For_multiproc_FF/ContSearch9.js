@@ -1,6 +1,6 @@
 (()=>{
 var X, Y, d = document.getElementById('contSearch');
- 
+var  doc=document; 
 var lft = d.coord.x, tp = d.coord.y-124;
 /*document.addEventListener('mousemove', u=>{X = u.clientX; Y = u.clientY;
  var  doc=document, lft = X, tp = Y-124, d = document.getElementById('contSearch');*/
@@ -175,5 +175,5 @@ function createSubmen() {
       }, 600);
 }
 
-}, {once:true})
+//}, {once:true})
 })()
