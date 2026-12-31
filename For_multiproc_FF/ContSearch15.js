@@ -1,9 +1,7 @@
 (()=>{
-var X, Y, d = document.getElementById('contSearch');
-var  doc=document; X = +d.getAttribute('x'); Y = +d.getAttribute('y'); 
-var lft = X, tp =Y-124, u = document.elementFromPoint(X, Y);
-/*document.addEventListener('mousemove', u=>{X = u.clientX; Y = u.clientY;
- var  doc=document, lft = X, tp = Y-124, d = document.getElementById('contSearch');*/
+var doc=document, d = doc.getElementById('contSearch');
+var X = lft = +d.getAttribute('x'), Y = +d.getAttribute('y'); 
+var tp = Y-124, u = doc.elementFromPoint(X, Y);
 d.className='mydiv_class';
 d.innerHTML=
     `  <div id="combo_"   class="_comb">
@@ -175,5 +173,4 @@ function createSubmen() {
       }, 600);
 }
 
-//}, {once:true})
 })()
