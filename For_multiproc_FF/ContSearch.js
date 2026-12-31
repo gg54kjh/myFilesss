@@ -33,7 +33,6 @@ d.insertAdjacentHTML('afterbegin',
 #contSearch #submen div {padding: 3px 8px; cursor:default}
 </style>`
 );
-doc.body.appendChild(d);
 var raznH = visualViewport.width - d.getBoundingClientRect().right - 10,
     raznV =  d.getBoundingClientRect().bottom - visualViewport.height;
 if(raznH<0) d.style.left = d.getBoundingClientRect().left + raznH +'px';
