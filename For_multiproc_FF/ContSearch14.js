@@ -41,7 +41,7 @@ var raznH = visualViewport.width - d.getBoundingClientRect().right - 10,
 if(raznH<0) d.style.left = d.getBoundingClientRect().left + raznH +'px';
 setTimeout(()=>{if(raznV>0) {d.style.top='unset'; d.style.bottom='3px'}}, 0);
 if(d.getBoundingClientRect().top<0)  d.style.top = '5px';
-var s = String(getSelection()); if (u.target.tagName == 'IMG') s = u.target.src;
+var s = String(getSelection()); if (u.tagName == 'IMG') s = u.src;
 if (!s) { 
    let inp = document.createElement('input');
    document.getElementById('contSearch').prepend(inp);
