@@ -1,7 +1,7 @@
 (()=>{
 var X, Y, d = document.getElementById('contSearch');
 var  doc=document; X = +d.getAttribute('x'); Y = +d.getAttribute('y'); 
-var lft = X, tp =Y-124, u = document.getElementFromPoint(X, Y);
+var lft = X, tp =Y-124, u = document.elementFromPoint(X, Y);
 /*document.addEventListener('mousemove', u=>{X = u.clientX; Y = u.clientY;
  var  doc=document, lft = X, tp = Y-124, d = document.getElementById('contSearch');*/
 d.className='mydiv_class';
