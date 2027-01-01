@@ -66,7 +66,7 @@ function translateWord(rawWord, targetElement) {
 
     GM.xmlHttpRequest({
         method: "GET",
-        url: "https://wooordhunt.ru" + encodeURIComponent(s.toLowerCase()),
+        url: "https://wooordhunt.ru/word/" + encodeURIComponent(s.toLowerCase()),
         onload: function(response) {
             if (/<title>Ooops<\/title>/i.test(response.responseText)) {
                 targetElement.textContent = `Слово «${s}» не найдено.`;
