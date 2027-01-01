@@ -1,4 +1,5 @@
 let  win = window,
+    b = document.activeElement,
     s = String(win.getSelection()) || b.value?.substring(b.selectionStart, b.selectionEnd),
     t = '<b>' + s + '</b><br>';
     if (/[א-ת]/.test(s)) {
