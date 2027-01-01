@@ -13,6 +13,8 @@ let  win = window,
           else {
             var doC = new DOMParser().parseFromString(response.responseText, "text/html") ;
             let ip = response.responseText.match(/(<strong>.*?<\/strong>) — (?:самые популярные переводы слова|это перевод «)/);
+           console.log(doC.querySelector('#glosbeTranslate_container'));
+            alert(doC.querySelector('#glosbeTranslate_container'));  
            let mash = doC.querySelector('#glosbeTranslate_container').innerText;
            mash = 'Автоперевод: '  +mash;
            if(ip) createDiv(ip[1]+ '\n' +mash);
