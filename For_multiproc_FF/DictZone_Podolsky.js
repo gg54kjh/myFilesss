@@ -11,7 +11,7 @@ let  win = window,
              createDiv('oops'); return
           }
           else {
-            let ip = response.responseText.match(/(<strong>.*?<\/strong>) — самые популярные переводы слова/);
+            let ip = response.responseText.match(/(<strong>.*?<\/strong>) — (?:самые популярные переводы слова|это перевод «)/);
             createDiv(ip[1])
           }
         }
