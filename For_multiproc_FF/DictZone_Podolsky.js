@@ -8,11 +8,15 @@ let  win = window,
         url: 'https://he.glosbe.com/he/ru/' + encodeURIComponent(s),
         onload: function(response) {
           if (/В настоящее время у нас нет переводов/i.test(response.responseText)) {
-             createDiv('oops'); return
+             createDiv(null, 'oops'); return
           }
           else {
+            var doC = new DOMParser().parseFromString(response.responseText, "text/html") ;
             let ip = response.responseText.match(/(<strong>.*?<\/strong>) — (?:самые популярные переводы слова|это перевод «)/);
-            createDiv(ip[1])
+           let mash = doC.querySelector('#glosbeTranslate_container').innerText;
+           mash = 'Автоперевод: '  +mash;
+           if(ip) createDiv(ip[1]+ '\n' +mash);
+           else  createDiv(mash)
           }
         }
      })
@@ -23,7 +27,7 @@ let  win = window,
             url: `https://wooordhunt.ru/word/${encodeURIComponent(s.toLowerCase())}`,
             onload: function(response) {
                 if (/<title>Ooops<\/title>/i.test(response.responseText)) {
-                    createDiv('oops');
+                    createDiv(null, 'oops');
                     return;
                 }
 
